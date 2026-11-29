@@ -8,6 +8,46 @@ title: Talks
 
 <li>
 <span class="talk-title">
+Phonon-Limited Mobility of Bi<sub>2</sub>O<sub>2</sub>Se from First-Principles GW Perturbation Theory
+</span><br>
+<span class="talk-type">Poster of Byeongchan Lee</span><br>
+<span class="talk-venue">International Quantum Materials Symposium 2026 (i-QMS 2026), Phoenix Island Resort, Jeju, Korea, Dec 3, 2026</span>
+</li>
+
+<li>
+<span class="talk-title">
+Computational Studies of Structural and Vibrational Properties in Moiré Materials
+</span><br>
+<span class="talk-type">Poster of Dongsin Kim</span><br>
+<span class="talk-venue">International Quantum Materials Symposium 2026 (i-QMS 2026), Phoenix Island Resort, Jeju, Korea, Dec 3, 2026</span>
+</li>
+
+<li>
+<span class="talk-title">
+First-principles Study on Electronic and Transport Properties of 1D Single-chain Heterojunctions
+</span><br>
+<span class="talk-type">Poster of Seongbin Park</span><br>
+<span class="talk-venue">International Quantum Materials Symposium 2026 (i-QMS 2026), Phoenix Island Resort, Jeju, Korea, Dec 3, 2026</span>
+</li>
+
+<li>
+<span class="talk-title">
+First-principles Study of Electronic Structure of Hydrogenated 2D Electride Gd<sub>2</sub>CH<sub>x</sub>
+</span><br>
+<span class="talk-type">Poster of Seungwoo Shin</span><br>
+<span class="talk-venue">International Quantum Materials Symposium 2026 (i-QMS 2026), Phoenix Island Resort, Jeju, Korea, Dec 3, 2026</span>
+</li>
+
+<li>
+<span class="talk-title">
+Polarons in Multilayer Hexagonal Boron Nitride
+</span><br>
+<span class="talk-type">Poster of Chaewoon Hong</span><br>
+<span class="talk-venue">International Quantum Materials Symposium 2026 (i-QMS 2026), Phoenix Island Resort, Jeju, Korea, Dec 3, 2026</span>
+</li>
+
+<li>
+<span class="talk-title">
 Quantum materials from first principles
 </span><br>
 <span class="talk-type">Colloquium of Young Woo Choi</span><br>
