@@ -16,6 +16,14 @@ Quantum materials from first principles
 
 <li>
 <span class="talk-title">
+Polarons and excitons in low-dimensional materials
+</span><br>
+<span class="talk-type">Poster of Young Woo Choi</span><br>
+<span class="talk-venue">2026 BrainLink X-Lab Day (Frontiers of Correlated Quantum Matter), Sheraton Grand Incheon Hotel, Incheon, Korea, Nov 29, 2026</span>
+</li>
+
+<li>
+<span class="talk-title">
 Sequential charge density wave transitions in 1T-TiSe<sub>2</sub> driven by vibrational free energy
 </span><br>
 <span class="talk-type">Contributed talk of Dongsin Kim</span><br>
