@@ -27,6 +27,8 @@ or an archived capture of the official event notice/schedule is used.
 
 | Image | Source |
 | --- | --- |
+| `iqms2026.webp` | [i-QMS 2026 promotional toolkit](https://www.iqms2026.org/main/ci_toolkit.htm), official symposium poster |
+| `brainlink2026.webp` | [BrainLink X-Lab Day, Incheon](https://www.kofst.or.kr/portal/bbs/B0000040/view.do?pstSn=7074&menuSn=30), cover of the organizer’s information booklet |
 | `kps2026fall.webp` | [KPS Fall 2026](https://www.kps.or.kr/conference/event/index.php?cfrid=27), official program-book cover |
 | `kps2026springbook.webp` | [KPS Spring 2026](https://www.kps.or.kr/conference/event/index.php?cfrid=26), official program-book cover |
 | `kps2025fall.webp` | [KPS Fall 2025](https://www.kps.or.kr/conference/event/index.php?cfrid=25), front of official cover spread |

@@ -1,4 +1,24 @@
 # One feed for /news/ and the five most recent homepage posts.
+- id: 2026-11-iqms
+  date: "2026-11-29"
+  category: Events
+  title: International Quantum Materials Symposium (i-QMS 2026), Jeju
+  comment: The first international edition of the symposium runs from November 29 to December 4 at Phoenix Island Resort in Jeju.
+  kind: poster
+  images:
+  - /images/news/iqms2026.webp
+  image_alt: Official i-QMS 2026 poster with the Jeju venue and symposium dates
+  link: https://www.iqms2026.org/
+- id: 2026-11-brainlink
+  date: "2026-11-27"
+  category: Events
+  title: BrainLink X-Lab Day in Incheon
+  comment: The workshop “Frontiers of Correlated Quantum Matter” took place November 27–29 at the Sheraton Grand Incheon.
+  kind: poster
+  images:
+  - /images/news/brainlink2026.webp
+  image_alt: BrainLink X-Lab Day booklet cover for Frontiers of Correlated Quantum Matter
+  link: https://www.kofst.or.kr/portal/bbs/B0000040/view.do?pstSn=7074&menuSn=30
 - id: 2026-11-multivalley-polarons-accepted
   date: "2026-11-24"
   category: Paper
