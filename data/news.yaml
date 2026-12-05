@@ -1,4 +1,8 @@
 # One feed for /news/ and the five most recent homepage posts.
+- id: 2026-12-iqms-best-poster-award
+  date: 2026-12
+  category: Member
+  comment: Dongsin Kim received the Best Poster Award at i-QMS 2026 in Jeju.
 - id: 2026-11-iqms
   date: "2026-11-29"
   category: Events
