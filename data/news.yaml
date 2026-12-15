@@ -1,4 +1,11 @@
 # One feed for /news/ and the five most recent homepage posts.
+- id: 2026-12-ai-donkey-accepted
+  date: "2026-12-14"
+  category: Paper
+  title: AI-Donkey paper accepted in APL Computational Physics
+  comment: Our paper “Enabling large language model agents for high-fidelity many-body perturbation theory calculations” introduces AI-Donkey, a framework that helps language model agents set up and run GW, GW-BSE, and GWPT calculations.
+  status: accepted
+  link: /publications/#publication-ai-donkey-2026
 - id: 2026-12-iqms-best-poster-award
   date: 2026-12
   category: Member

@@ -8,6 +8,10 @@ title: Publications
   <p>† Equal Contributions, * Corresponding Author</p>
 </div>
 
+25. <span id="publication-ai-donkey-2026" class="publication-title">Enabling large language model agents for high-fidelity many-body perturbation theory calculations</span><br>
+Benran Zhang, **Byeongchan Lee**, Zien Zhu, Chih-En Hsu, Zhenfa Zheng, Hung-Chung Hsueh, **Young Woo Choi**, Mauro Del Ben, and Zhenglu Li\*<br>
+<span class="publication-citation">APL Computational Physics (accepted, 2026)</span> <a href="https://arxiv.org/abs/2610.20779" target="_blank" rel="noopener noreferrer">[arXiv:2610.20779]</a>.
+
 24. <span id="publication-multivalley-polarons-2026" class="publication-title">Multivalley polarons at the onset of a Lifshitz transition in doped WS<sub>2</sub></span><br>
 Yoonseok Oh†, Changmo Kang†, **Min Chul Choi**†, Jaewoo Choi, Sung Won Jung, Timur K. Kim, Cephise Cacho, Makoto Hashimoto, Donghui Lu, Patrick S. Kirchmann, Jonathan A. Sobota, Zhi-Xun Shen, **Young Woo Choi**\*, and Keun Su Kim\*<br>
 <span class="publication-citation">Nature Communications (accepted, 2026).</span>
