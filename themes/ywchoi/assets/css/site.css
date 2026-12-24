@@ -50,6 +50,7 @@ main { margin-top: 2.5rem; }
 .roster li, .semesters li { margin-top: .45rem; }
 main > ol li + li, .semesters > li + li { margin-top: 1.25rem; }
 .publication-title, .talk-title, .lecture-semester { font-weight: bold; }
+#all-publications { margin-top: 1.75rem; }
 .intro { margin: .6rem 0 1.25rem; }
 
 @media (min-width: 62rem) {

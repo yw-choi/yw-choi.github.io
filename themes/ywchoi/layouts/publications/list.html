@@ -1,0 +1,31 @@
+{{ define "main" }}
+<h1>{{ .Title }}</h1>
+<div class="intro">
+  <p class="profile-links">
+    <a href="{{ .Params.scholar }}" target="_blank" rel="noopener noreferrer">Google Scholar</a>
+    <a href="#all-publications">All Publications</a>
+  </p>
+  <p>† Equal Contributions, * Corresponding Author</p>
+</div>
+
+{{/* Reuse complete entries, keeping each title anchor only in the full list. */}}
+{{ $papers := newScratch }}
+{{ range $entry := findRE `(?s)<li>.*?</li>` .Content }}
+  {{ range findRESubmatch ` id="([^"]+)"` $entry 1 }}
+    {{ $papers.Set (index . 1) (replace $entry (index . 0) "") }}
+  {{ end }}
+{{ end }}
+<h2 id="selected-papers" tabindex="-1">Selected Papers</h2>
+<ol>
+  {{ range .Params.selected_papers }}
+    {{ with $papers.Get . }}
+      {{ . | safeHTML }}
+    {{ else }}
+      {{ errorf "Unknown selected paper: %s" . }}
+    {{ end }}
+  {{ end }}
+</ol>
+
+<h2 id="all-publications" tabindex="-1">All Publications</h2>
+{{ .Content }}
+{{ end }}
