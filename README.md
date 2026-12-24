@@ -120,9 +120,9 @@ The site is automatically deployed to GitHub Pages via GitHub Actions when chang
 ### Adding Publications
 
 Edit `content/publications/_index.md` and add new publications in the numbered list format.
-The homepage's **Recent Papers** section automatically uses the first five entries,
-in the same order. Keep the `publication-title` and `publication-citation` spans;
-give each title a stable `id` so its homepage link opens the matching entry.
+Keep the `publication-title` and `publication-citation` spans and give each title
+a stable `id`. To update **Selected Papers**, list the title IDs in display order
+under `selected_papers` in the front matter. Both lists use the same entries.
 
 ### Adding News and Photos
 

@@ -1,12 +1,13 @@
 ---
 title: Publications
+scholar: https://scholar.google.com/citations?user=Qv4pipEAAAAJ
+selected_papers:
+  - publication-multivalley-polarons-2026
+  - publication-18
+  - publication-non-equilibrium-2026
+  - publication-electromigration-2022
+  - publication-graphene-moire-2021
 ---
-
-<h1>Publications</h1>
-<div class="intro">
-  <p><a href="https://scholar.google.com/citations?user=Qv4pipEAAAAJ" target="_blank" rel="noopener noreferrer">Google Scholar</a></p>
-  <p>† Equal Contributions, * Corresponding Author</p>
-</div>
 
 25. <span id="publication-ai-donkey-2026" class="publication-title">Enabling large language model agents for high-fidelity many-body perturbation theory calculations</span><br>
 Benran Zhang, **Byeongchan Lee**, Zien Zhu, Chih-En Hsu, Zhenfa Zheng, Hung-Chung Hsueh, **Young Woo Choi**, Mauro Del Ben, and Zhenglu Li\*<br>
@@ -84,11 +85,11 @@ Yangjin Lee†, **Young Woo Choi**†, Kihyun Lee, Chengyu Song, Peter Ercius, M
 Jangwon Kim†, Youjin Lee†, **Young Woo Choi**†, Taek Sun Jung, Suhan Son, Jonghyeon Kim, Hyoung Joon Choi, Je-Geun Park, and Jae Hoon Kim<br>
 <span class="publication-citation"><a href="https://www.doi.org/10.1021/acsomega.3c01019" target="_blank" rel="noopener noreferrer">ACS Omega **8**, 14190 (2023)</a>.</span>
 
-6. <span class="publication-title">Resonantly Enhanced Electromigration Forces for Adsorbates on Graphene</span><br>
+6. <span id="publication-electromigration-2022" class="publication-title">Resonantly Enhanced Electromigration Forces for Adsorbates on Graphene</span><br>
 **Young Woo Choi** and Marvin L. Cohen<br>
 <span class="publication-citation"><a href="https://journals.aps.org/prl/abstract/10.1103/PhysRevLett.129.206801" target="_blank" rel="noopener noreferrer">Physical Review Letters **129**, 206801 (2022)</a>.</span>
 
-5. <span class="publication-title">Dichotomy of Electron-Phonon Coupling in Graphene Moiré Flat Bands</span><br>
+5. <span id="publication-graphene-moire-2021" class="publication-title">Dichotomy of Electron-Phonon Coupling in Graphene Moiré Flat Bands</span><br>
 **Young Woo Choi** and Hyoung Joon Choi<br>
 <span class="publication-citation"><a href="https://journals.aps.org/prl/abstract/10.1103/PhysRevLett.127.167001" target="_blank" rel="noopener noreferrer">Physical Review Letters **127**, 167001 (2021)</a></span> <a href="https://arxiv.org/abs/2103.16132" target="_blank" rel="noopener noreferrer">[arXiv:2103.16132]</a>.
 
